@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11182d">
+    <meta name="description" content="A gentle bubble-popping game for a quiet moment.">
+    <title>Bubble Garden — a little breathing space</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="intro">
+        <p class="eyebrow">A LITTLE MOMENT FOR YOU</p>
+        <h1>Bubble Garden</h1>
+        <p class="subtitle">Let your thoughts float by. Pop a few bubbles and take a breath.</p>
+      </header>
+
+      <section class="welcome-card" id="welcome-screen" aria-labelledby="welcome-title">
+        <div class="welcome-art" aria-hidden="true">
+          <span class="welcome-bubble welcome-bubble-one"></span>
+          <span class="welcome-bubble welcome-bubble-two"></span>
+          <span class="welcome-bubble welcome-bubble-three"></span>
+        </div>
+        <p class="eyebrow">YOUR LITTLE GARDEN</p>
+        <h2 id="welcome-title" tabindex="-1">Ready for a breather?</h2>
+        <p class="welcome-copy">Take one gentle minute to pop floating bubbles. There’s no pressure and no score to chase—just a quiet moment for you.</p>
+        <button class="button button-primary welcome-button" id="welcome-button" type="button">Start relaxing</button>
+      </section>
+
+      <section class="game-card" id="game-screen" aria-labelledby="game-title" hidden>
+        <div class="game-top">
+          <div>
+            <h2 id="game-title">Your quiet space</h2>
+            <p class="instructions" id="instructions">Tap or click the bubbles as they drift by.</p>
+          </div>
+          <div class="stats" aria-label="Game stats">
+            <div class="stat">
+              <span class="stat-label">Popped</span>
+              <span class="stat-value" id="score" aria-live="polite">0</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Time</span>
+              <span class="stat-value" id="time">1:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="playfield"
+          id="playfield"
+          role="group"
+          aria-label="Bubble garden play area"
+          aria-describedby="instructions game-status"
+        >
+          <div class="garden-hill garden-hill-back" aria-hidden="true"></div>
+          <div class="garden-hill garden-hill-front" aria-hidden="true"></div>
+          <p class="field-message" id="field-message" aria-hidden="true">Ready when you are</p>
+        </div>
+
+        <div class="game-bottom">
+          <p class="game-status" id="game-status" aria-live="polite">No rush. This is your time.</p>
+          <div class="controls">
+            <button class="button button-secondary" id="end-button" type="button">End session</button>
+            <button class="button button-primary" id="pause-button" type="button">Take a pause</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="results-card" id="results-screen" aria-labelledby="results-title" aria-live="polite" hidden>
+        <p class="eyebrow">A MOMENT WELL SPENT</p>
+        <h2 id="results-title" tabindex="-1">Beautifully done.</h2>
+        <p class="results-copy">Your last game:</p>
+        <p class="results-score"><span id="final-score">0</span><span id="final-score-label"> bubbles popped</span></p>
+        <p class="results-prompt">Would you like another quiet minute, or are you ready to leave the garden?</p>
+        <div class="results-controls">
+          <button class="button button-primary" id="replay-button" type="button">Play again</button>
+          <button class="button button-secondary" id="exit-button" type="button">Exit to welcome</button>
+        </div>
+      </section>
+
+      <p class="gentle-note" id="gentle-note">There’s no high score to chase. Just breathe, and enjoy the moment.</p>
+    </main>
+  </body>
+</html>
