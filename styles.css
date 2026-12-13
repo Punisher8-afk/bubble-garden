@@ -448,14 +448,26 @@ h2 {
 }
 
 .site-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
   margin-top: 12px;
   color: #8793b5;
-  font-size: 0.76rem;
-  text-align: center;
+  font-size: 0.72rem;
+  letter-spacing: 0.035em;
 }
 
-.site-credit span {
-  color: #b7aaff;
+.credit-tagline {
+  color: #9da9c9;
+}
+
+.credit-separator {
+  color: #7062c7;
+}
+
+.credit-name {
+  color: #c4b8ff;
   font-weight: 700;
 }
 
